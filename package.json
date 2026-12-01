@@ -6,8 +6,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
-    "typecheck": "tsc -b"
+    "build": "tsc && vite build",
+    "typecheck": "tsc"
   },
   "dependencies": {
     "@justinrijsdijk/miss-els-ui-theme-sdk": "^1.0.0",
